@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>Enter your name.</p>
+    <input type="text" id="name">
+    <button onclick="greet()">
+        SUMBIT
+    </button>
+    <p id="text"></p>
+    <script>
+        function greet()
+        {
+        var n=document.getElementById("name").value
+        document.getElementById("text").innerText="Welcome "+n
+        }
+    </script>
+</body>
+</html>
